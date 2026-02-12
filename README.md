@@ -94,3 +94,4 @@ npm run build
 - **Animations**: Subtle CSS-only micro-animations (pulse, bounce, scale) to provide a premium feel without overhead.
 
 
+

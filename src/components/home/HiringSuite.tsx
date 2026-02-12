@@ -74,3 +74,4 @@ const HiringSuite = () => {
 };
 
 export default HiringSuite;
+
